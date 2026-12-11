@@ -92,6 +92,13 @@
     footer { border-top: 1px solid var(--card-border); margin-top: 48px; padding: 22px 0 40px; color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
     footer a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.2); }
     footer a:hover { color: var(--accent-2); }
+    .consent-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1200; display: flex; justify-content: center; }
+    .consent-inner { max-width: 980px; width: 100%; background: rgba(15, 20, 40, 0.96); border: 1px solid var(--card-border); border-radius: 14px; padding: 14px 16px; display: flex; gap: 14px; align-items: center; justify-content: space-between; box-shadow: 0 10px 40px rgba(0,0,0,0.35); }
+    .consent-inner p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .consent-inner p strong { color: #fff; }
+    .consent-inner a { color: var(--accent-2); }
+    .consent-actions { display: flex; gap: 8px; flex-shrink: 0; }
+    @media (max-width: 640px) { .consent-inner { flex-direction: column; align-items: stretch; } .consent-actions { justify-content: flex-end; } }
   </style>
 </head>
 <body>
@@ -102,6 +109,7 @@
         <a href="/hizliyaz/">Oyun</a>
         <a href="/hizliyaz/rehberler.html">Rehberler</a>
         <a href="/hizliyaz/araclar.html">Araçlar</a>
+        <a href="/hizliyaz/hata-haritasi.html">Hata Haritası</a>
         <a href="/hizliyaz/sss.html">SSS</a>
         <a href="/hizliyaz/hakkinda.html">Hakkında</a>
       </nav>
